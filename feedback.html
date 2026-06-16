@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contact and Feedback Form</title>
+</head>
+
+<body>
+
+    <center>
+        <h2>Contact and Feedback Form</h2>
+        <p>Thank you for visiting my resume. Your feedback is valuable!</p>
+    </center>
+    <hr>
+    <form action="/action.php">
+        <fieldset>
+            <legend><b>Contact Information</b></legend>
+            Full Name:
+            <input type="text" placeholder="Your name" size="30">
+            <br><br>
+            Email:
+            <input type="email" placeholder="email">
+            <br><br>
+            Phone No.:
+            <input type="tel" placeholder="phone number">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>
+                <b>Select your Gender</b>
+            </legend>
+            <label for="100">
+                <input type="radio" value="Male" name="Gender" id="100">Male
+            </label>
+            <label for="101">
+                <input type="radio" value="Female" name="Gender" id="101">Female
+            </label>
+            <label for="102">
+                <input type="radio" value="Other" name="Gender" id="101">Other
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Purpose of Contact</b></legend>
+            <Label for="103">
+                <input type="radio" name="Purpose" id="103">Job Opportunity
+            </Label>
+            <br><br>
+            <Label for="104">
+                <input type="radio" name="Purpose" id="104">Projects
+            </Label><br><br>
+            <Label for="105">
+                <input type="radio" name="Purpose" id="105">General Query
+            </Label><br><br>
+            <Label for="106">
+                <input type="radio" name="Purpose" id="106">Internship
+            </Label>
+        </fieldset>
+
+        <br>
+        <fieldset>
+            <legend><b>Resume Feedback</b></legend>
+            What did you like in my resume?
+            <br><br>
+            <input type="checkbox" value="Skills" name="like">Skills<br><br>
+            <input type="checkbox" value="Education" name="like">Education<br><br>
+            <input type="checkbox" value="Projects" name="like">Projects<br><br>
+            <input type="checkbox" value="Achivements" name="like">Achivements
+
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><b>Feedback</b></legend>
+
+            <textarea name="Feedback" rows="5" cols="30" placeholder="write your feedback here....."></textarea>
+        </fieldset>
+
+        <br>
+        <center>
+            <input type="submit" value="Send Feedback">
+
+            <input type="reset" value="Reset Form">
+        </center>
+    </form>
+</body>
+
+</html>
